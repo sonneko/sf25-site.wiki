@@ -10,8 +10,8 @@
 
 ### ダウンロード(clone)
 ```bash
-$ git clone https://github.com/sonneko/sf25-site-temporary.git
-$ cd sf25-site-temporary
+$ git clone https://github.com/sonneko/sf25-site.git
+$ cd sf25-site
 ```
 VScodeでこのディレクトリを開いておく。以下VScodeのterminalで実行する。
 
