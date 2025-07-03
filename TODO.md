@@ -18,6 +18,7 @@
 
 他
 - サイトマップ生成の設定
+　　https://github.com/vercel/next.js/issues/59136#issuecomment-1938195038
 - assets及びpublicディレクトリに本番データ注入
 - SEO最適化
 - パンフレットダウンロード機能
