@@ -1,8 +1,8 @@
 # 企画情報スキーマ
 
-eg：/assets/booths/clas_j2d.yaml
-```clas_j2d.yaml
-id: "clas_j2d"
+eg：/assets/booths/clas-j2d.yaml
+```clas-j2d.yaml
+id: "clas-j2d"
 name: "動く射的"
 group: "中学2年D組"
 description: "\"動く\"射的やってます。ぜひ来てください！"
